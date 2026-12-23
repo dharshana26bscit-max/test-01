@@ -1,0 +1,11 @@
+{
+  "appId": "com.localcommunity.app",
+  "appName": "Accessly",
+  "webDir": "dist",
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "css",
+      "initialViewportFitValueHint": "cover"
+    }
+  }
+}
